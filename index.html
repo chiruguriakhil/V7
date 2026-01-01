@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marriage Surprise</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="flowers"></div>
+
+<!-- ENTRY GATE -->
+<section class="page active" id="entry">
+  <h1 class="colorful">
+    Osey Naa Mamatha ❤️<br>
+    E Questions ki Correct Ga Answer Chesthene<br>
+    Neen Surprise Ento Thelusthadhi
+  </h1>
+  <div class="para glow-box" id="questionBox"></div>
+  <div class="btn-row" id="options"></div>
+</section>
+
+<!-- MAIN APP -->
+<div id="app" style="display:none">
+
+<section class="page" id="page1">
+<h1 class="colorful">We are getting Married Through This Application<br>By the Grace of the Lord Jesus Christ 💖</h1>
+<div class="para glow-box">
+This application is created with love and faith.<br>
+Every word here comes from my heart.<br>
+Our journey is guided by prayer.<br>
+God stands at the center of our love.<br>
+Marriage is sacred and holy.<br>
+Commitment binds us forever.<br>
+This is the beginning of our life.
+</div>
+<button class="glow-btn" onclick="goToPage(2)">Start</button>
+</section>
+
+<section class="page" id="page2">
+<h2 class="colorful">Love • Marriage • God</h2>
+<div id="quoteBox" class="para glow-box"></div>
+<button class="glow-btn" onclick="nextQuote()">Continue</button>
+</section>
+
+<section class="page" id="page3">
+<h2 class="colorful">Will you be my wife?</h2>
+<div class="para glow-box">
+This question comes from my soul.<br>
+I ask with honesty and faith.<br>
+My heart has already chosen you.<br>
+Love brought us here together.<br>
+God guided every step we took.<br>
+Marriage is my promise to you.<br>
+Say yes to forever.
+</div>
+<div class="btn-row">
+<button class="glow-btn" onclick="goToPage(4)">Yes - I will be</button>
+<button class="glow-btn danger" onclick="showLock()">No - I am not interested</button>
+</div>
+</section>
+
+<section class="page" id="page4">
+<h2 class="colorful">Marriage Details</h2>
+<div class="para glow-box">Groom Name: Akhil</div>
+<div class="para glow-box">
+<input id="brideName" placeholder="Enter Your Full Name">
+<input placeholder="Enter Your Date of Birth">
+<input placeholder="Enter Your Place of Birth">
+</div>
+<button class="glow-btn" onclick="saveBride()">Submit</button>
+</section>
+
+<section class="page" id="page5">
+<h2 class="colorful">Holy Marriage Certificate</h2>
+<div class="para glow-box" id="certificateText"></div>
+<button class="glow-btn" onclick="goToPage(6)">Continue</button>
+</section>
+
+<section class="page" id="page6">
+<h2 class="colorful">I am Wishing You A Happy New Year 🎊<br>My Love And My Wife My Life 💗</h2>
+<div class="para glow-box">
+This year we begin our married life.<br>
+Together we face every challenge.<br>
+Love strengthens us daily.<br>
+Faith protects our home.<br>
+God walks with us always.<br>
+Marriage is our blessing.<br>
+Forever starts now.
+</div>
+<button class="glow-btn" onclick="goToPage(7)">Continue</button>
+</section>
+
+<section class="page" id="page7">
+<h2 class="colorful">My Wife ❤️ Naa Mudhula Pellaaama 💕</h2>
+<div class="para glow-box">
+You are my partner in life.<br>
+My love is endless for you.<br>
+Marriage united our souls.<br>
+God sealed our promise.<br>
+This app is our witness.<br>
+My heart belongs to you.<br>
+Always and forever.
+</div>
+<div class="btn-row">
+<button class="glow-btn" onclick="emojiRain('💋')">Kiss 😘</button>
+<button class="glow-btn" onclick="emojiRain('🫂')">Hug 🫂</button>
+</div>
+</section>
+
+</div>
+
+<!-- LOCK POPUP -->
+<div id="lockPopup">
+  <div class="popup glow-box">
+    <h3>Enter Password</h3>
+    <input type="number" id="lockPass">
+    <button class="glow-btn" onclick="unlock()">Unlock</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

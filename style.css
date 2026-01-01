@@ -1,0 +1,16 @@
+
+body{margin:0;font-family:serif;background:#fff;overflow-x:hidden}
+.page{display:none;min-height:100vh;padding:20px;text-align:center;animation:fade .4s}
+.page.active{display:block}
+.colorful{background:linear-gradient(45deg,#ff4d6d,#ffb703,#8338ec);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.glow-btn{padding:12px 26px;margin:12px;font-size:16px;border:none;border-radius:30px;background:#d6336c;color:#fff;box-shadow:0 0 18px #ff85a2}
+.danger{background:#555}
+.btn-row{display:flex;justify-content:center;gap:20px;flex-wrap:wrap}
+.para{max-width:900px;margin:20px auto;padding:20px;line-height:1.8;font-size:18px}
+.glow-box{border:2px solid gold;box-shadow:0 0 20px gold;border-radius:18px;background:rgba(255,255,255,0.9)}
+input{padding:12px;width:85%;margin:8px;border-radius:14px;border:1px solid #ccc}
+#lockPopup{display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);justify-content:center;align-items:center}
+.popup{background:#fff;padding:20px;border-radius:20px;width:260px}
+.flowers span{position:fixed;top:-10%;font-size:22px;animation:fall linear infinite;opacity:.7}
+@keyframes fall{to{transform:translateY(110vh)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
